@@ -62,5 +62,21 @@
     "category": "Nature",
     "minutes": 90,
     "description": "Fictional practice book for the nature collection."
+  },
+  {
+    "id": "books-09",
+    "title": "Digital Dreams",
+    "creator": "Tara Moon",
+    "category": "Science fiction",
+    "minutes": 300,
+    "description": "Fictional practice book for the science fiction collection."
+  },
+  {
+    "id": "books-10",
+    "title": "Urban Sketches",
+    "creator": "Liam Frost",
+    "category": "Art",
+    "minutes": 200,
+    "description": "Fictional practice book for the art collection."
   }
 ]

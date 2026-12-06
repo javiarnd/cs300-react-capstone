@@ -1,3 +1,13 @@
-export default function BookList() {
-  return <div>Book List</div>;
+import BookCard from "./BookCard.jsx";
+
+export default function BookList({ books }) {
+  return (
+    <ul className="book-list">
+      {books.map((book) => (
+        <li key={book.id}>
+          <BookCard book={book} />
+        </li>
+      ))}
+    </ul>
+  );
 }
