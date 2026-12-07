@@ -130,7 +130,7 @@ body {
     background-color: var(--card);
 }
 
-a, .plan-card button, .search-filter button, .plan-form button, .plan-form select {
+a, .plan-card button, .search-filter button, .plan-form button, .plan-form select, .request-error button {
     align-items: center;
     justify-content: center;
     display: flex;
@@ -150,7 +150,7 @@ a, .plan-card button, .search-filter button, .plan-form button, .plan-form selec
     width: 100%;
 }
 
-.nav-link-container a:hover, .book-card a:hover, .plan-card button:hover, a:hover, .search-filter button:hover {
+.nav-link-container a:hover, .book-card a:hover, .plan-card button:hover, a:hover, .search-filter button:hover, .request-error button:hover {
     background-color: var(--hover);
     color: var(--active);
     transform: scale(1.06);
@@ -161,7 +161,7 @@ a, .plan-card button, .search-filter button, .plan-form button, .plan-form selec
     color: var(--active);
 }
 
-.book-card a:hover, .plan-card button:hover, a:hover, .search-filter button:hover {
+.book-card a:hover, .plan-card button:hover, a:hover, .search-filter button:hover, .request-error button:hover  {
     transform: none;
 }
 
@@ -210,12 +210,17 @@ a, .plan-card button, .search-filter button, .plan-form button, .plan-form selec
     grid-template-columns: repeat(auto-fill, minmax(270px, 1fr), 1fr);
 }
 
-.book-card, .plan-card, .empty-request, .search-filter, .plan-form, .not-found {
+.book-card, .plan-card, .empty-request, .search-filter, .plan-form, .not-found, .book-detail, .request-error {
     background: var(--card);
     border: 1px solid var(--line);
     border-radius: 8px;
     padding: 1rem;
     margin-bottom: 1rem;
+}
+
+.book-detail-btn-container {
+  display: flex;
+  gap: 1rem;
 }
 
 .not-found {
@@ -272,6 +277,21 @@ input, textarea {
     border: 1px solid var(--error);
 }
 
+.request-error {
+    border-left: 4px solid var(--error);
+    background: var(--error-light);
+}
+
+.request-error p {
+    margin: 0 0 0.75rem;
+    color: var(--error);
+    font-weight: 600;
+}
+
+.request-error button {
+    display: inline-flex;  
+}
+
 @media (max-width: 600px) {
     .nav-link-container a {
         flex: 1 1 auto;
@@ -294,9 +314,14 @@ input, textarea {
         align-items: center;
     }
 
+    .request-error button {
+        width: 100%;
+    }
+
     .plan-card button,
     .search-filter button,
-    .plan-form button {
+    .plan-form button,
+    .request-error button {
         min-height: 44px;
     }
 }

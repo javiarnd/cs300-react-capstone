@@ -51,8 +51,10 @@ export default function BookDetailPage() {
           <p>Category: {book.category}</p>
           <p>Length: {book.minutes} minutes</p>
           <p>{book.description}</p>
+          <div className="book-detail-btn-container">
           <Link to={`/plan/new?bookId=${book.id}`}>Add to plan</Link>
           <Link to="/books">Back to all books</Link>
+          </div>
         </article>
       )}
     </main>
