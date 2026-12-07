@@ -1,5 +1,6 @@
 import { NavLink } from "react-router";
 import useBooks from "./useBooks.js";
+import ThemeToggle from "./ThemeToggle.jsx";
 
 function Header() {
   const { status, books } = useBooks();
@@ -36,6 +37,7 @@ function Header() {
         <NavLink to="/search">Search</NavLink>
         <NavLink to="/plan" end>All Plans</NavLink>
         <NavLink to="/plan/new">Add New Plan</NavLink>
+        <ThemeToggle />
       </nav>
     </header>
   );

@@ -13,10 +13,12 @@ export default function NotFoundPage() {
   }, []);
 
   return (
-    <main className="not-found">
-      <h1 ref={headingRef} tabIndex={-1}>Page Not Found</h1>
-      <p>We couldn't find that page.</p>
-      <Link to="/books">Back to all books</Link>
-    </main>
+      <main>
+        <h1 ref={headingRef} tabIndex={-1}>Page Not Found</h1>
+        <section className="not-found">
+          <p>We couldn't find that page.</p>
+          <Link to="/books">Back to all books</Link>
+        </section>
+      </main>
   );
 }

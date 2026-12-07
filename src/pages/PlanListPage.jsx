@@ -17,7 +17,7 @@ export default function PlanListPage({ entries, onRemove }) {
 
   return (
     <main>
-      <h1 ref={headingRef} tabIndex={-1}>My Plan</h1>
+      <h1 ref={headingRef} tabIndex={-1}>{entries.length === 1 ? "My Plan" : "My Plans"}</h1>
 
       {entries.length > 0 && status === "loading" && <p role="status">Loading your plans...</p>}
 
